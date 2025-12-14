@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A peaceful digital museum showcasing biblical artifacts, manuscripts, and sacred artworks preserved through history." />
+    <link rel="icon" href="images/icon.ico">
+    <link rel="stylesheet" href="styles/styles.css">
+    <title>Χριστιανικό Μουσείο - Christian Museum</title>
+</head>
+<body>
+    <!--contact-->
+    <div id="contactModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Contact Us</h2>
+            <div class="modal-grid">
+                <div class="contact-info">
+                    <p>We'd love to hear from you. Whether you have questions about our collection, want to submit your artwork, or simply want to connect, feel free to reach out.</p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <strong>Email</strong>
+                            <p>nayatsolen@gmail.com</p>
+                        </div>
+                        <div class="contact-item">
+                            <strong>Phone</strong>
+                            <p>+63 951 4141 316</p>
+                        </div>
+                        <div class="contact-item">
+                            <strong>Address</strong>
+                            <p>12 Museum Street, Kabacan, North Cotabato, Philippines</p>
+                        </div>
+                    </div>
+                </div>
+                <form id="contactForm">
+                    <div class="form-group">
+                        <label for="name">Full Name</label>
+                        <input type="text" id="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="subject">Subject</label>
+                        <select id="subject" required>
+                            <option value="">Select a subject</option>
+                            <option value="general">General Inquiry</option>
+                            <option value="artwork">Artwork Submission</option>
+                            <option value="collaboration">Collaboration</option>
+                            <option value="feedback">Feedback</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="submit-btn">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="nav">
+        <div class="nav-brand">
+            <img src="images/icon.ico" alt="Museum Icon" class="nav-icon">
+            <div class="logo">Χριστιανικό Μουσείο</div>
+        </div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="learn.html">Learn</a></li>
+            <li><button id="contactBtn" class="sign-in-btn">Contact Us</button></li>
+        </ul>
+    </nav>
+
+    <section class="hero">
+        <div class="slideshow-container">
+            <div class="mySlides fade">
+                <a href="https://www.oen.org.il/en/info/boat" target="_blank">
+                    <img src="https://images.unsplash.com/photo-1604782206219-3b9576575203?w=1600&q=80" alt="The Galilee Boat">
+                    <div class="slide-caption">
+                        <h2>The Galilee Boat</h2>
+                        <p>A 2,000-year-old fishing vessel discovered in 1986, typical of boats used by Jesus and his disciples on the Sea of Galilee.</p>
+                    </div>
+                </a>
+            </div>
+            <div class="mySlides fade">
+                <a href="https://www.biblicalarchaeology.org/daily/biblical-sites-places/biblical-archaeology-sites/the-siloam-pool-where-jesus-healed-the-blind-man/" target="_blank">
+                    <img src="https://images.unsplash.com/photo-1568322445389-f64ac2515020?w=1600&q=80" alt="Pool of Siloam">
+                    <div class="slide-caption">
+                        <h2>Pool of Siloam</h2>
+                        <p>The first-century pool where Jesus healed a blind man (John 9), discovered in 2004 during drainage repairs in Jerusalem.</p>
+                    </div>
+                </a>
+            </div>
+            <div class="mySlides fade">
+                <a href="https://www.biblicalarchaeology.org/daily/people-cultures-in-the-bible/people-in-the-bible/pontius-pilate/" target="_blank">
+                    <img src="https://images.unsplash.com/photo-1590073242678-70ee3fc28e8e?w=1600&q=80" alt="The Pilate Stone">
+                    <div class="slide-caption">
+                        <h2>The Pilate Stone</h2>
+                        <p>Discovered in 1961, this inscription confirms Pontius Pilate as Prefect of Judea, the Roman governor who sentenced Jesus to crucifixion.</p>
+                    </div>
+                </a>
+            </div>
+            <div class="mySlides fade">
+                <a href="https://www.biblicalarchaeology.org/daily/biblical-artifacts/artifacts-and-the-bible/the-caiaphas-tomb-in-jerusalem/" target="_blank">
+                    <img src="https://images.unsplash.com/photo-1609137144813-7d9921338f24?w=1600&q=80" alt="Caiaphas Ossuary">
+                    <div class="slide-caption">
+                        <h2>The Caiaphas Ossuary</h2>
+                        <p>Discovered in 1990, this bone box inscribed with "Joseph son of Caiaphas" likely contained the remains of the high priest who presided over Jesus' trial.</p>
+                    </div>
+                </a>
+            </div>
+            <div class="mySlides fade">
+                <a href="https://www.biblicalarchaeology.org/daily/biblical-artifacts/the-nazareth-inscription/" target="_blank">
+                    <img src="https://images.unsplash.com/photo-1461360228754-6e81c478b882?w=1600&q=80" alt="Nazareth Inscription">
+                    <div class="slide-caption">
+                        <h2>The Nazareth Inscription</h2>
+                        <p>A first-century imperial edict imposing death penalty for stealing bodies from tombs, possibly issued in response to reports of Jesus' resurrection.</p>
+                    </div>
+                </a>
+            </div>
+            <a class="prev" onclick="plusSlides(-1)">❮</a>
+            <a class="next" onclick="plusSlides(1)">❯</a>
+        </div>
+
+        <div class="dot-container">
+            <span class="dot" onclick="currentSlide(1)"></span>
+            <span class="dot" onclick="currentSlide(2)"></span>
+            <span class="dot" onclick="currentSlide(3)"></span>
+            <span class="dot" onclick="currentSlide(4)"></span>
+            <span class="dot" onclick="currentSlide(5)"></span>
+        </div>
+
+        <div class="hero-text">
+            <h1>Welcome to Χριστιανικό Μουσείο</h1>
+            <p>Explore the divine beauty of Christian art through centuries of masterful paintings that depict the life, teachings, and profound moments of Christ and scenarios in the Bible 2000 years ago.</p>
+        </div>
+    </section>
+
+    <!-- Sacred Masterpieces -->
+    <section class="gallery">
+        <div class="container">
+            <h2 class="section-title">Sacred Masterpieces</h2>
+            
+            <article class="painting-feature">
+                <div class="painting-media">
+                    <img src="images/Holy_Trinity,_Upper_Tooting_-_Wall_painting_-_geograph.org.uk_-_5271134.jpg" alt="Icon of the Holy Trinity">
+                </div>
+
+                <div class="painting-content">
+                    <h3>Icon of the Holy Trinity</h3>
+                    <p>The Icon of the Holy Trinity, attributed to Andrei Rublev, is one of the most revered works of Eastern Orthodox Christian art. Painted in the early 15th century, it represents the three angels who visited Abraham, symbolizing the Father, Son, and Holy Spirit.</p>
+                    <p>Rublev’s use of harmony, balance, and subdued color creates a spiritual calm that invites contemplation rather than dramatic storytelling.</p>
+                    <cite>Source: Tretyakov Gallery, Moscow</cite>
+                </div>
+            </article>
+
+            <article class="painting-feature reverse">
+                <div class="painting-media">
+                    <img src="images/Rembrandt_Harmensz_van_Rijn_-_The_Return_of_the_Prodigal_Son.jpg" alt="The Return of the Prodigal Son">
+                </div>
+                <div class="painting-content">
+                    <h3>The Return of the Prodigal Son</h3>
+                    <p>Rembrandt's Return of the Prodigal Son, completed around 1669 near the end of his life, is described by art historian Kenneth Clark as possibly "the greatest picture ever painted." The monumental work depicts the moment when the repentant son, shattered and broken, kneels before his father seeking forgiveness. The father's hands are remarkable - the left appears masculine while the right seems more delicate and feminine, as if representing both parents. The painting reflects Rembrandt's own life experiences with loss and hardship, making it his spiritual testament to mercy and divine forgiveness.</p>
+                    <cite>The Return of the Prodigal Son, c. 1669, Rembrandt van Rijn, Oil on canvas</cite>
+                    
+                    <div class="artifacts">
+                        <h4>Artifacts</h4>
+                        <div class="artifact-item">
+                            <h5>Rembrandt's Early Etchings (1636)</h5>
+                            <p>Rembrandt began exploring the Prodigal Son theme over 30 years before this final masterpiece, showing his lifelong fascination with the parable of forgiveness and redemption.</p>
+                        </div>
+                        <div class="artifact-item">
+                            <h5>Henri Nouwen's Book (1992)</h5>
+                            <p>The spiritual writer spent hours contemplating this painting at the Hermitage in 1986 and wrote "The Return of the Prodigal Son: A Story of Homecoming" based on his meditation.</p>
+                        </div>
+                        <div class="facts-box">
+                            <p><strong>Did you know?</strong> The father's hands are different - the left appears masculine while the right seems more delicate and feminine, symbolizing both mother and father's love.</p>
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+            <article class="painting-feature">
+                <div class="painting-media">
+                    <img src="images/Hunt-light-of-the-world.jpeg" alt="The Light of the World">
+                </div>
+                <div class="painting-content">
+                    <h3>The Light of the World</h3>
+                    <p>William Holman Hunt's The Light of the World (1851-1853) represents Christ knocking on an overgrown, long-unopened door, illustrating Revelation 3:20. The door has no handle and can only be opened from inside, representing "the obstinately shut mind." Hunt painted it by candlelight at night in Ewell, Surrey, to achieve realistic lighting effects. The painting is steeped in symbolism - the lantern represents the light of conscience, Christ's halo the light of salvation, and the fallen apples symbolize original sin.</p>
+                    <cite>The Light of the World, 1851-1853, William Holman Hunt, Oil on canvas</cite>
+                    
+                    <div class="artifacts">
+                        <h4>Artifacts</h4>
+                        <div class="artifact-item">
+                            <h5>The Renaissance-Style Frame</h5>
+                            <p>The extraordinary frame was created by two female artists, Hilda Hewlett and Miss Smith, complementing the painting's Pre-Raphaelite attention to detail.</p>
+                        </div>
+                        <div class="artifact-item">
+                            <h5>1904 World Tour Documentation</h5>
+                            <p>The larger 1904 version toured globally, and four-fifths of Australia's population viewed it, making it one of the most viewed artworks in history.</p>
+                        </div>
+                        <div class="facts-box">
+                            <p><strong>Did you know?</strong> Hunt painted this by moonlight and candlelight outdoors at night in Ewell, Surrey, to achieve the realistic lighting effects.</p>
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+            <article class="painting-feature reverse">
+                <div class="painting-media">
+                    <img src="images/Rembrandt_Christ_in_the_Storm_on_the_Lake_of_Galilee.jpg" alt="The Storm on the Sea of Galilee">
+                </div>
+                <div class="painting-content">
+                    <h3>The Storm on the Sea of Galilee</h3>
+                    <p>Rembrandt's Storm on the Sea of Galilee (1633) is his only seascape and depicts Christ calming the storm as described in Mark 4. The dramatic painting shows fourteen men aboard the vessel - Christ, twelve disciples, and remarkably, Rembrandt himself looking out at the viewer while clutching a rope. On March 18, 1990, thieves disguised as police officers stole this painting along with 12 others from the Isabella Stewart Gardner Museum in Boston. Valued at over $500 million collectively, it remains the largest unsolved art heist in U.S. history.</p>
+                    <cite>The Storm on the Sea of Galilee, 1633, Rembrandt van Rijn, Oil on canvas</cite>
+                    
+                    <div class="artifacts">
+                        <h4>Artifacts</h4>
+                        <div class="artifact-item">
+                            <h5>The Empty Frame at Gardner Museum</h5>
+                            <p>The museum still displays the empty frame where the painting once hung, serving as a haunting reminder and a symbol of hope for its eventual return.</p>
+                        </div>
+                        <div class="artifact-item">
+                            <h5>FBI Investigation Files (1990-Present)</h5>
+                            <p>Despite extensive FBI investigations and a $10 million reward, none of the 13 stolen works have been recovered since the infamous 1990 heist.</p>
+                        </div>
+                        <div class="facts-box">
+                            <p><strong>Did you know?</strong> Rembrandt painted himself into the boat - he's the figure looking directly at the viewer while holding his hat during the storm.</p>
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+            <article class="painting-feature">
+                <div class="painting-media">
+                    <img src="images/The_Baptism_of_Christ_(Verrocchio_&_Leonardo)_Full_Version.jpg" alt="The Baptism of Christ">
+                </div>
+                <div class="painting-content">
+                    <h3>The Baptism of Christ</h3>
+                    <p>Painted around 1448-1450, The Baptism of Christ by Piero della Francesca is a masterpiece that combines spiritual devotion with mathematical precision. The composition centers on Christ being baptized in what appears to be a local river near Piero's hometown of Sansepolcro, rather than the River Jordan. Above Christ hovers a dove representing the Holy Spirit, with the figure of Christ, John's hand, the bowl, and the bird forming a precise vertical axis that divides the painting symmetrically. Piero used egg tempera which creates a translucent quality, and the pale trunk of the walnut tree echoes Christ's white flesh.</p>
+                    <cite>The Baptism of Christ, c. 1448-1450, Piero della Francesca, Egg tempera on poplar wood</cite>
+                    
+                    <div class="artifacts">
+                        <h4>Artifacts</h4>
+                        <div class="artifact-item">
+                            <h5>"On Perspective for Painting" Treatise (1470s-1480s)</h5>
+                            <p>Piero wrote three mathematical treatises including this pioneering work on perspective, making him a revolutionary figure in both art and mathematics.</p>
+                        </div>
+                        <div class="artifact-item">
+                            <h5>Commission Documents (c. 1440)</h5>
+                            <p>Originally commissioned by the Camaldolese Monastery of Sansepolcro around 1440, the painting was later bought by the National Gallery in London in 1861.</p>
+                        </div>
+                        <div class="facts-box">
+                            <p><strong>Did you know?</strong> The painting's composition uses the golden ratio, with the walnut tree dividing the scene according to this mathematical principle of perfect proportion.</p>
+                        </div>
+                    </div>
+                </div>
+            </article>
+        </div>
+    </section>
+    
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-section">
+                    <h4>Who We Are</h4>
+                    <p>Χριστιανικό Μουσείο is a digital sanctuary dedicated to preserving and sharing the profound beauty of Christian art.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>For Artists</h4>
+                    <p>We welcome submissions from contemporary Christian artists. Contact us to learn about exhibition opportunities.</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Χριστιανικό Μουσείο - Christian Museum. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
